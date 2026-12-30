@@ -26,7 +26,8 @@ export function summary(days) {
   const today = days.at(-1).date, [y, m] = today.split('-').map(Number)
   const months = Array.from({ length: 12 }, (_, i) => new Date(Date.UTC(y, m - 12 + i, 1)).toISOString().slice(0, 7)).map((id) => ({ id, name: NAMES[+id.slice(5) - 1], days: days.filter((d) => d.date.startsWith(id)) }))
   const all = months.flatMap((x) => x.days), best = all.reduce((a, d) => (d.count > a.count ? d : a))
-  return { today, months, best: best.count ? best : null, total: all.reduce((a, d) => a + d.count, 0), active: all.filter((d) => d.count).length }
+  // the totals cover GitHub's whole year, so they match the calendar on the profile. The blocks are full months, so its oldest days can fall outside the city.
+  return { today, months, best: best.count ? best : null, total: days.reduce((a, d) => a + d.count, 0), active: days.filter((d) => d.count).length }
 }
 
 export function city(days, { narrow = false } = {}) {
