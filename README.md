@@ -10,8 +10,6 @@ Hi! I build interfaces and design systems with React and TypeScript, and work on
 
 <picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/Alec-NK/Alec-NK/main/art/stack-narrow.svg"><img src="https://raw.githubusercontent.com/Alec-NK/Alec-NK/main/art/stack.svg" alt="A 15-key macropad with my daily stack. Front-end: React, TypeScript, JavaScript, HTML, CSS. Design systems: Storybook, Ant Design, styled-components. Testing: Vitest, Jest, Testing Library. Back-end: Node.js, PostgreSQL, MySQL, Docker." width="100%"></picture>
 
-Also: Emotion, React Native and Next.js.
-
 ## 🏙️ GitHub activity
 
 <picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/Alec-NK/Alec-NK/main/art/city-narrow.svg"><img src="https://raw.githubusercontent.com/Alec-NK/Alec-NK/main/art/city.svg" alt="My last 12 months on GitHub as a city at night. Each block is a month, each building a day, and its height is that day's contributions." width="100%"></picture>
