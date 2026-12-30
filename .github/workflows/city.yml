@@ -1,0 +1,31 @@
+name: Redraw the city
+
+on:
+  schedule:
+    - cron: '17 3 * * *' # every night at 00:17 in Curitiba
+  workflow_dispatch: # or by hand, from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency: city
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Draw the last 12 months
+        run: node art/source/build.mjs city
+        env:
+          LOGIN: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save the new picture
+        run: |
+          git add art/city.svg art/city-narrow.svg
+          if git diff --cached --quiet; then echo 'Nothing changed'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Redraw the city'
+          git push

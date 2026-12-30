@@ -1,38 +1,17 @@
-# Hi, I'm Alec Eiki!
+<a href="https://www.linkedin.com/in/alec-nakamura/"><picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/Alec-NK/Alec-NK/main/art/header-narrow.svg"><img src="https://raw.githubusercontent.com/Alec-NK/Alec-NK/main/art/header.svg" alt="Alec Nakamura, full-stack developer with a front-end focus. React, TypeScript, Node.js." width="100%"></picture></a>
 
-<a href="https://www.linkedin.com/in/alec-nakamura/">
-  <img align="center" src="https://img.shields.io/badge/LinkedIn-1C1C1C?style=for-the-badge&logo=linkedin&logoColor=E93757" />
-</a>
+Hi! I build interfaces and design systems with React and TypeScript, and work on the Node.js APIs behind them.
 
-<p align="left">
-  <ul>
-    <li>I’m currently working as Junior Web Developer</li>
-    <li>Software Engineering student at Pontifícia Universidade Católica do Paraná</li>
-    <li>📫 How to reach me: <strong>alec.arquivos@gmail.com</strong></li>
-  </ul>
-</p>
+- Working in web development since 2021
+- Software Engineering graduate from Pontifícia Universidade Católica do Paraná
+- 📫 How to reach me: **alec.arquivos@gmail.com** or [LinkedIn](https://www.linkedin.com/in/alec-nakamura/)
 
-## :rocket:&nbsp; Technologies
-#### Main Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white"/>
-</p>
+## 🚀 Stack
 
-#### Basic Knowledge and Studying
-<p align="left">
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/nextjs-000?logo=next.js&logoColor=fff&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
+<picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/Alec-NK/Alec-NK/main/art/stack-narrow.svg"><img src="https://raw.githubusercontent.com/Alec-NK/Alec-NK/main/art/stack.svg" alt="A 15-key macropad with my daily stack. Front-end: React, TypeScript, JavaScript, HTML, CSS. Design systems: Storybook, Ant Design, styled-components. Testing: Vitest, Jest, Testing Library. Back-end: Node.js, PostgreSQL, MySQL, Docker." width="100%"></picture>
 
-## ⚙️ &nbsp;GitHub Analytics
-<p align="left">
-  <img width="460em" src="https://github-readme-stats.vercel.app/api?username=Alec-NK&show_icons=true&&hide_border=true&title_color=E93757&icon_color=E93757&text_color=FFFFFF&bg_color=1A1A1A" alt="alec's stats"/> &nbsp;
-  <img width="350em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alec-NK&layout=compact&&hide_border=true&title_color=E93757&icon_color=E93757&text_color=FFFFFF&bg_color=1A1A1A" alt="alec's most languages"/>
-</p>
+Also: Emotion, React Native and Next.js.
+
+## 🏙️ GitHub activity
+
+<picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/Alec-NK/Alec-NK/main/art/city-narrow.svg"><img src="https://raw.githubusercontent.com/Alec-NK/Alec-NK/main/art/city.svg" alt="My last 12 months on GitHub as a city at night. Each block is a month, each building a day, and its height is that day's contributions." width="100%"></picture>
